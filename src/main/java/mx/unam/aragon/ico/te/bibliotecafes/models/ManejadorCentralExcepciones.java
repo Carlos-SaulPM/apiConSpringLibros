@@ -13,7 +13,7 @@ import java.util.Map;
 public class ManejadorCentralExcepciones {
 
     @ExceptionHandler(LibroException.class)
-    public ResponseEntity<String> handleLibroException(LibroException ex) {
+    public ResponseEntity<String> manejarErroresLibro(LibroException ex) {
         return ResponseEntity.status(HttpStatus.NOT_FOUND).body(ex.getMessage());
     }
 
